@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="330" viewBox="0 0 1400 330">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8f9c94"/>
+    </marker>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1f2a24" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="330" fill="#ffffff"/>
+<text x="30" y="48" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="26" font-weight="700" fill="#26332c" text-anchor="start" >订单状态流转</text>
+<text x="1370" y="47" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="15" font-weight="400" fill="#7d887f" text-anchor="end" >模拟支付 · 可取消 · 库存回补</text>
+<rect x="80" y="105" width="220" height="74" rx="20" ry="20" fill="#fff4e8" stroke="#d18a43" stroke-width="1.6" />
+<text x="190" y="136" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="22" font-weight="700" fill="#d18a43" text-anchor="middle" >待支付</text>
+<text x="190" y="160" font-family="Consolas, monospace" font-size="13" font-weight="400" fill="#d18a43" text-anchor="middle" >pending_payment</text>
+<rect x="420" y="105" width="220" height="74" rx="20" ry="20" fill="#eef5f1" stroke="#1f5c4a" stroke-width="1.6" />
+<text x="530" y="136" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="22" font-weight="700" fill="#1f5c4a" text-anchor="middle" >待发货</text>
+<text x="530" y="160" font-family="Consolas, monospace" font-size="13" font-weight="400" fill="#1f5c4a" text-anchor="middle" >pending_shipping</text>
+<text x="530" y="207" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" font-weight="400" fill="#7d887f" text-anchor="middle" >支付成功后销量累计</text>
+<rect x="760" y="105" width="220" height="74" rx="20" ry="20" fill="#edf4f4" stroke="#3c7f7c" stroke-width="1.6" />
+<text x="870" y="136" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="22" font-weight="700" fill="#3c7f7c" text-anchor="middle" >待收货</text>
+<text x="870" y="160" font-family="Consolas, monospace" font-size="13" font-weight="400" fill="#3c7f7c" text-anchor="middle" >pending_receipt</text>
+<text x="870" y="207" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" font-weight="400" fill="#7d887f" text-anchor="middle" >管理员确认发货</text>
+<rect x="1100" y="105" width="220" height="74" rx="20" ry="20" fill="#f2f3f1" stroke="#66736b" stroke-width="1.6" />
+<text x="1210" y="136" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="22" font-weight="700" fill="#66736b" text-anchor="middle" >已完成</text>
+<text x="1210" y="160" font-family="Consolas, monospace" font-size="13" font-weight="400" fill="#66736b" text-anchor="middle" >completed</text>
+<text x="1210" y="207" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" font-weight="400" fill="#7d887f" text-anchor="middle" >用户确认收货</text>
+<line x1="300" y1="142" x2="420" y2="142" stroke="#8f9c94" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="360" y="128" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" font-weight="500" fill="#7d887f" text-anchor="middle" >模拟支付</text>
+<line x1="640" y1="142" x2="760" y2="142" stroke="#8f9c94" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="700" y="128" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" font-weight="500" fill="#7d887f" text-anchor="middle" >管理员发货</text>
+<line x1="980" y1="142" x2="1100" y2="142" stroke="#8f9c94" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1040" y="128" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" font-weight="500" fill="#7d887f" text-anchor="middle" >确认收货</text>
+<rect x="80" y="245" width="250" height="58" rx="17" ry="17" fill="#f7f4ef" stroke="#aca79c" stroke-width="1.5" />
+<text x="205" y="271" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" font-weight="700" fill="#6f746d" text-anchor="middle" >已取消  cancelled</text>
+<text x="205" y="293" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13" font-weight="400" fill="#7d887f" text-anchor="middle" >用户 / 管理员取消</text>
+<line x1="190" y1="179" x2="190" y2="245" stroke="#8f9c94" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="203" y="221" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13" font-weight="500" fill="#7d887f" text-anchor="start" >仅待支付</text>
+<text x="350" y="280" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" font-weight="400" fill="#7d887f" text-anchor="start" >提交订单即预占库存；取消后自动返还</text>
+</svg>

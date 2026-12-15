@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+.pytest_cache/
+.pytest_cache
+.env
+backend/.env
+
+# Node
+node_modules/
+dist/
+*.local
+
+# Report generation intermediates
+docs/tools/output/
+
+# Logs and runtime files
+*.log
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
